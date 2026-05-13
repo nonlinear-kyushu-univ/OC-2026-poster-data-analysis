@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="510.50" height="367.00" viewBox="144.75 14.00 510.50 367.00" font-family="sans-serif">
+<defs>
+<marker id="arrow2" viewBox="144.75 14.00 510.50 367.00" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#854F0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+
+<text x="400" y="35" text-anchor="middle" font-size="20" font-weight="500" fill="#2C2C2A">交絡因子による見かけの相関</text>
+
+<!-- Z: confounder at top -->
+<g>
+<circle cx="400" cy="120" r="44" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+<text x="400" y="115" text-anchor="middle" font-size="22" font-weight="500" fill="#633806">Z</text>
+<text x="400" y="138" text-anchor="middle" font-size="12" fill="#854F0B">交絡因子</text>
+</g>
+
+<!-- X: cause -->
+<g>
+<circle cx="220" cy="260" r="44" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+<text x="220" y="270" text-anchor="middle" font-size="22" font-weight="500" fill="#0C447C">X</text>
+</g>
+
+<!-- Y: effect -->
+<g>
+<circle cx="580" cy="260" r="44" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+<text x="580" y="270" text-anchor="middle" font-size="22" font-weight="500" fill="#0C447C">Y</text>
+</g>
+
+<!-- Z to X (causal arrow) -->
+<line x1="368" y1="153" x2="252" y2="227" stroke="#854F0B" stroke-width="1.8" marker-end="url(#arrow2)"/>
+<!-- Z to Y (causal arrow) -->
+<line x1="432" y1="153" x2="548" y2="227" stroke="#854F0B" stroke-width="1.8" marker-end="url(#arrow2)"/>
+
+<!-- Spurious correlation X-Y (dashed line, no arrow) -->
+<line x1="266" y1="275" x2="534" y2="275" stroke="#A32D2D" stroke-width="1.8" stroke-dasharray="7 5"/>
+<text x="400" y="298" text-anchor="middle" font-size="13" font-weight="500" fill="#A32D2D">見かけの相関</text>
+
+<!-- Caption (moved to bottom) -->
+<text x="400" y="345" text-anchor="middle" font-size="13" fill="#2C2C2A">XとYに直接の因果関係はないが、Zの変動が両方を動かすため統計的相関が観察される</text>
+
+<!-- Legend -->
+<g transform="translate(180, 370)">
+<line x1="0" y1="0" x2="40" y2="0" stroke="#854F0B" stroke-width="1.8" marker-end="url(#arrow2)"/>
+<text x="50" y="4" font-size="12" fill="#5F5E5A">真の因果関係</text>
+<line x1="200" y1="0" x2="240" y2="0" stroke="#A32D2D" stroke-width="1.8" stroke-dasharray="7 5"/>
+<text x="250" y="4" font-size="12" fill="#5F5E5A">統計的相関のみ</text>
+</g>
+</svg>

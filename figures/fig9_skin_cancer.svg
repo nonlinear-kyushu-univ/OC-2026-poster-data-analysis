@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="754.00" height="520.50" viewBox="35.50 14.00 754.00 520.50" font-family="sans-serif">
+<defs>
+<marker id="arrow9" viewBox="35.50 14.00 754.00 520.50" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#444441" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+
+<text x="400" y="35" text-anchor="middle" font-size="20" font-weight="500" fill="#2C2C2A">事例C: CNNによる皮膚癌の画像診断</text>
+
+<!-- Step 1: Input image -->
+<g transform="translate(40, 90)">
+<rect x="0" y="0" width="140" height="140" rx="8" fill="#FAECE7" stroke="#993C1D" stroke-width="0.8"/>
+<text x="70" y="25" text-anchor="middle" font-size="14" font-weight="500" fill="#712B13">皮膚画像</text>
+<circle cx="70" cy="80" r="28" fill="#D85A30" opacity="0.6"/>
+<circle cx="62" cy="73" r="14" fill="#712B13" opacity="0.6"/>
+<circle cx="78" cy="86" r="7" fill="#4A1B0C" opacity="0.7"/>
+<text x="70" y="128" text-anchor="middle" font-size="11" fill="#993C1D">病変部の臨床写真</text>
+</g>
+
+<line x1="190" y1="160" x2="225" y2="160" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow9)"/>
+
+<!-- Step 2: CNN -->
+<g transform="translate(230, 70)">
+<rect x="0" y="0" width="350" height="180" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/>
+<text x="175" y="28" text-anchor="middle" font-size="14" font-weight="500" fill="#3C3489">畳み込みニューラルネット (Inception v3)</text>
+
+<g transform="translate(20, 55)">
+<!-- Conv layer 1 -->
+<rect x="0" y="20" width="50" height="60" fill="#CECBF6" stroke="#534AB7" stroke-width="0.8"/>
+<rect x="4" y="24" width="50" height="60" fill="#CECBF6" stroke="#534AB7" stroke-width="0.8" opacity="0.7"/>
+<rect x="8" y="28" width="50" height="60" fill="#CECBF6" stroke="#534AB7" stroke-width="0.8" opacity="0.5"/>
+<text x="29" y="105" text-anchor="middle" font-size="11" fill="#3C3489">Conv</text>
+
+<!-- Conv layer 2 -->
+<rect x="80" y="30" width="40" height="46" fill="#AFA9EC" stroke="#534AB7" stroke-width="0.8"/>
+<rect x="84" y="34" width="40" height="46" fill="#AFA9EC" stroke="#534AB7" stroke-width="0.8" opacity="0.7"/>
+<rect x="88" y="38" width="40" height="46" fill="#AFA9EC" stroke="#534AB7" stroke-width="0.8" opacity="0.5"/>
+<text x="104" y="105" text-anchor="middle" font-size="11" fill="#3C3489">Conv</text>
+
+<!-- Conv layer 3 -->
+<rect x="150" y="38" width="28" height="32" fill="#7F77DD" stroke="#534AB7" stroke-width="0.8"/>
+<rect x="154" y="42" width="28" height="32" fill="#7F77DD" stroke="#534AB7" stroke-width="0.8" opacity="0.7"/>
+<rect x="158" y="46" width="28" height="32" fill="#7F77DD" stroke="#534AB7" stroke-width="0.8" opacity="0.5"/>
+<text x="170" y="105" text-anchor="middle" font-size="11" fill="#3C3489">Conv</text>
+
+<!-- FC layer (vertical line of dots) -->
+<g transform="translate(220, 30)">
+<circle cx="0" cy="0" r="5" fill="#534AB7"/>
+<circle cx="0" cy="16" r="5" fill="#534AB7"/>
+<circle cx="0" cy="32" r="5" fill="#534AB7"/>
+<circle cx="0" cy="48" r="5" fill="#534AB7"/>
+<text x="0" y="75" text-anchor="middle" font-size="11" fill="#3C3489">FC</text>
+</g>
+
+<!-- Output (3 dots) -->
+<g transform="translate(280, 38)">
+<circle cx="0" cy="0" r="6" fill="#26215C"/>
+<circle cx="0" cy="16" r="6" fill="#26215C"/>
+<circle cx="0" cy="32" r="6" fill="#26215C"/>
+<text x="0" y="60" text-anchor="middle" font-size="11" fill="#3C3489">Output</text>
+</g>
+</g>
+</g>
+
+<line x1="585" y1="160" x2="620" y2="160" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow9)"/>
+
+<!-- Step 3: Output -->
+<g transform="translate(625, 70)">
+<rect x="0" y="0" width="160" height="180" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+<text x="80" y="28" text-anchor="middle" font-size="14" font-weight="500" fill="#085041">分類結果</text>
+
+<!-- Probability bars -->
+<g transform="translate(15, 50)">
+<text x="0" y="10" font-size="11" fill="#085041">悪性黒色腫</text>
+<rect x="0" y="16" width="100" height="9" fill="#9FE1CB" opacity="0.4" stroke="#0F6E56" stroke-width="0.5"/>
+<rect x="0" y="16" width="84" height="9" fill="#0F6E56"/>
+<text x="130" y="24" font-size="10" fill="#085041" text-anchor="end">84%</text>
+
+<text x="0" y="50" font-size="11" fill="#085041">良性母斑</text>
+<rect x="0" y="56" width="100" height="9" fill="#9FE1CB" opacity="0.4" stroke="#0F6E56" stroke-width="0.5"/>
+<rect x="0" y="56" width="13" height="9" fill="#0F6E56" opacity="0.5"/>
+<text x="130" y="64" font-size="10" fill="#085041" text-anchor="end">13%</text>
+
+<text x="0" y="90" font-size="11" fill="#085041">その他</text>
+<rect x="0" y="96" width="100" height="9" fill="#9FE1CB" opacity="0.4" stroke="#0F6E56" stroke-width="0.5"/>
+<rect x="0" y="96" width="3" height="9" fill="#0F6E56" opacity="0.3"/>
+<text x="130" y="104" font-size="10" fill="#085041" text-anchor="end">3%</text>
+</g>
+</g>
+
+<!-- Training data block -->
+<g transform="translate(40, 290)">
+<rect x="0" y="0" width="360" height="100" rx="8" fill="none" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="180" y="28" text-anchor="middle" font-size="15" font-weight="500" fill="#2C2C2A">学習データ</text>
+<text x="180" y="58" text-anchor="middle" font-size="13" fill="#2C2C2A">約13万枚の臨床画像 / 2,000以上の疾患カテゴリ</text>
+<text x="180" y="82" text-anchor="middle" font-size="13" fill="#2C2C2A">ImageNet で事前学習 → 皮膚画像で転移学習</text>
+</g>
+
+<!-- Performance block -->
+<g transform="translate(420, 290)">
+<rect x="0" y="0" width="360" height="100" rx="8" fill="none" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="180" y="28" text-anchor="middle" font-size="15" font-weight="500" fill="#2C2C2A">性能評価</text>
+<text x="180" y="58" text-anchor="middle" font-size="13" fill="#2C2C2A">21名の認定皮膚科専門医と性能比較</text>
+<text x="180" y="82" text-anchor="middle" font-size="13" fill="#2C2C2A">感度・特異度ともに専門医と同等以上を達成</text>
+</g>
+
+<!-- Bottom: limitation -->
+<g transform="translate(40, 410)">
+<rect x="0" y="0" width="740" height="65" rx="8" fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.8" opacity="0.5"/>
+<text x="370" y="28" text-anchor="middle" font-size="14" font-weight="500" fill="#791F1F">第1章の論点との関連</text>
+<text x="370" y="52" text-anchor="middle" font-size="13" fill="#791F1F">学習データに含まれる撮影機材・人種・部位の偏り(選択バイアス)が臨床応用での課題となる</text>
+</g>
+
+<!-- Citation -->
+<text x="400" y="510" text-anchor="middle" font-size="12" fill="#5F5E5A">Esteva, A., Kuprel, B., Novoa, R. A., et al., Dermatologist-level classification of skin cancer with deep neural networks,</text>
+<text x="400" y="528" text-anchor="middle" font-size="12" fill="#5F5E5A">Nature, 542, 115–118, (2017).</text>
+</svg>

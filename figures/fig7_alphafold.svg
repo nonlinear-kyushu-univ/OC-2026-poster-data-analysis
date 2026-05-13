@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="729.00" height="462.50" viewBox="35.50 14.00 729.00 462.50" font-family="sans-serif">
+<defs>
+<marker id="arrow7" viewBox="35.50 14.00 729.00 462.50" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#444441" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+
+<text x="400" y="35" text-anchor="middle" font-size="20" font-weight="500" fill="#2C2C2A">事例A: AlphaFoldによるタンパク質構造予測</text>
+
+<!-- Step 1: Amino acid sequence -->
+<g transform="translate(40, 80)">
+<rect x="0" y="0" width="200" height="100" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.8"/>
+<text x="100" y="28" text-anchor="middle" font-size="14" font-weight="500" fill="#0C447C">アミノ酸配列</text>
+<text x="100" y="58" text-anchor="middle" font-size="13" font-family="monospace" fill="#185FA5">M K T A Y I A K Q...</text>
+<text x="100" y="82" text-anchor="middle" font-size="11" fill="#185FA5">1次元の文字列</text>
+</g>
+
+<line x1="245" y1="130" x2="285" y2="130" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow7)"/>
+
+<!-- Step 2: MSA -->
+<g transform="translate(290, 80)">
+<rect x="0" y="0" width="220" height="100" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/>
+<text x="110" y="22" text-anchor="middle" font-size="14" font-weight="500" fill="#3C3489">多重配列整列(MSA)</text>
+<g font-family="monospace" font-size="10" fill="#3C3489">
+<text x="20" y="44">M K T A Y I A K Q</text>
+<text x="20" y="58">M R T A F I S K Q</text>
+<text x="20" y="72">M K S A Y V A R Q</text>
+</g>
+<text x="110" y="92" text-anchor="middle" font-size="11" fill="#3C3489">近縁種から進化情報を抽出</text>
+</g>
+
+<line x1="515" y1="130" x2="555" y2="130" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow7)"/>
+
+<!-- Step 3: Deep model -->
+<g transform="translate(560, 80)">
+<rect x="0" y="0" width="200" height="100" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.8"/>
+<text x="100" y="28" text-anchor="middle" font-size="14" font-weight="500" fill="#633806">深層モデル</text>
+<text x="100" y="55" text-anchor="middle" font-size="13" fill="#633806">Evoformer</text>
+<text x="100" y="73" text-anchor="middle" font-size="13" fill="#633806">+ Structure Module</text>
+</g>
+
+<!-- Down arrow from deep model -->
+<line x1="660" y1="195" x2="660" y2="240" stroke="#444441" stroke-width="1.5" marker-end="url(#arrow7)"/>
+
+<!-- Step 4: 3D structure -->
+<g transform="translate(490, 250)">
+<rect x="0" y="0" width="270" height="140" rx="8" fill="#FAECE7" stroke="#993C1D" stroke-width="0.8"/>
+<text x="135" y="28" text-anchor="middle" font-size="14" font-weight="500" fill="#712B13">立体構造 (3D)</text>
+
+<g transform="translate(60, 50)">
+<path d="M0 30 Q 10 15, 25 20 Q 40 25, 50 15 Q 60 5, 75 10 Q 90 15, 100 5" stroke="#D85A30" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M100 5 Q 115 0, 130 10" stroke="#D85A30" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M0 60 L 150 60" stroke="#712B13" stroke-width="3" fill="none" stroke-dasharray="4 3"/>
+<path d="M5 78 L 145 78" stroke="#712B13" stroke-width="3" fill="none" stroke-dasharray="4 3"/>
+</g>
+</g>
+
+<!-- Left side: insight -->
+<g transform="translate(40, 250)">
+<rect x="0" y="0" width="430" height="140" rx="8" fill="none" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="215" y="28" text-anchor="middle" font-size="15" font-weight="500" fill="#2C2C2A">研究の意義</text>
+<text x="20" y="60" font-size="13" fill="#2C2C2A">・実験的構造決定: 約10万件 / 既知配列: 数十億件</text>
+<text x="20" y="85" font-size="13" fill="#2C2C2A">・観測データの大きなギャップを深層モデルで補完</text>
+<text x="20" y="110" font-size="13" fill="#2C2C2A">・50年以上未解決の「タンパク質折りたたみ問題」</text>
+<text x="35" y="128" font-size="13" fill="#2C2C2A">に実験精度に近い予測を実現</text>
+</g>
+
+<!-- Citation -->
+<text x="400" y="430" text-anchor="middle" font-size="12" fill="#5F5E5A">Jumper, J., Evans, R., Pritzel, A., et al.,</text>
+<text x="400" y="450" text-anchor="middle" font-size="12" fill="#5F5E5A">Highly accurate protein structure prediction with AlphaFold,</text>
+<text x="400" y="470" text-anchor="middle" font-size="12" fill="#5F5E5A">Nature, 596, 583–589, (2021).</text>
+</svg>

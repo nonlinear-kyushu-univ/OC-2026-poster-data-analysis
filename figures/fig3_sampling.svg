@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="729.00" height="349.50" viewBox="35.50 13.75 729.00 349.50" font-family="sans-serif">
+<text x="400" y="35" text-anchor="middle" font-size="20" font-weight="500" fill="#2C2C2A">主なサンプリング設計</text>
+
+<!-- 1. Simple Random Sampling -->
+<g transform="translate(40, 75)">
+<rect x="0" y="0" width="240" height="220" rx="8" fill="none" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="120" y="28" text-anchor="middle" font-size="15" font-weight="500" fill="#2C2C2A">単純無作為抽出</text>
+
+<!-- population dots -->
+<g opacity="0.3">
+<circle cx="35" cy="75" r="4" fill="#888780"/>
+<circle cx="70" cy="68" r="4" fill="#888780"/>
+<circle cx="105" cy="80" r="4" fill="#888780"/>
+<circle cx="140" cy="72" r="4" fill="#888780"/>
+<circle cx="175" cy="78" r="4" fill="#888780"/>
+<circle cx="210" cy="68" r="4" fill="#888780"/>
+<circle cx="48" cy="105" r="4" fill="#888780"/>
+<circle cx="85" cy="115" r="4" fill="#888780"/>
+<circle cx="120" cy="105" r="4" fill="#888780"/>
+<circle cx="155" cy="110" r="4" fill="#888780"/>
+<circle cx="190" cy="105" r="4" fill="#888780"/>
+<circle cx="42" cy="140" r="4" fill="#888780"/>
+<circle cx="78" cy="148" r="4" fill="#888780"/>
+<circle cx="115" cy="142" r="4" fill="#888780"/>
+<circle cx="150" cy="148" r="4" fill="#888780"/>
+<circle cx="185" cy="142" r="4" fill="#888780"/>
+<circle cx="210" cy="148" r="4" fill="#888780"/>
+</g>
+<!-- selected -->
+<circle cx="70" cy="68" r="5.5" fill="#185FA5"/>
+<circle cx="140" cy="72" r="5.5" fill="#185FA5"/>
+<circle cx="120" cy="105" r="5.5" fill="#185FA5"/>
+<circle cx="190" cy="105" r="5.5" fill="#185FA5"/>
+<circle cx="42" cy="140" r="5.5" fill="#185FA5"/>
+<circle cx="150" cy="148" r="5.5" fill="#185FA5"/>
+
+<text x="120" y="195" text-anchor="middle" font-size="12" fill="#5F5E5A">全個体が等確率で選ばれる</text>
+</g>
+
+<!-- 2. Stratified Sampling -->
+<g transform="translate(290, 75)">
+<rect x="0" y="0" width="220" height="220" rx="8" fill="none" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="110" y="28" text-anchor="middle" font-size="15" font-weight="500" fill="#2C2C2A">層化抽出</text>
+
+<!-- 3 strata -->
+<rect x="15" y="55" width="190" height="38" rx="3" fill="#E1F5EE" opacity="0.6" stroke="#0F6E56" stroke-width="0.8"/>
+<rect x="15" y="100" width="190" height="38" rx="3" fill="#E6F1FB" opacity="0.6" stroke="#185FA5" stroke-width="0.8"/>
+<rect x="15" y="145" width="190" height="38" rx="3" fill="#FAEEDA" opacity="0.6" stroke="#854F0B" stroke-width="0.8"/>
+
+<g opacity="0.35">
+<circle cx="35" cy="74" r="4" fill="#0F6E56"/>
+<circle cx="70" cy="74" r="4" fill="#0F6E56"/>
+<circle cx="105" cy="74" r="4" fill="#0F6E56"/>
+<circle cx="140" cy="74" r="4" fill="#0F6E56"/>
+<circle cx="175" cy="74" r="4" fill="#0F6E56"/>
+<circle cx="35" cy="119" r="4" fill="#185FA5"/>
+<circle cx="70" cy="119" r="4" fill="#185FA5"/>
+<circle cx="105" cy="119" r="4" fill="#185FA5"/>
+<circle cx="140" cy="119" r="4" fill="#185FA5"/>
+<circle cx="175" cy="119" r="4" fill="#185FA5"/>
+<circle cx="35" cy="164" r="4" fill="#854F0B"/>
+<circle cx="70" cy="164" r="4" fill="#854F0B"/>
+<circle cx="105" cy="164" r="4" fill="#854F0B"/>
+<circle cx="140" cy="164" r="4" fill="#854F0B"/>
+<circle cx="175" cy="164" r="4" fill="#854F0B"/>
+</g>
+<circle cx="70" cy="74" r="5.5" fill="#0F6E56"/>
+<circle cx="140" cy="74" r="5.5" fill="#0F6E56"/>
+<circle cx="105" cy="119" r="5.5" fill="#185FA5"/>
+<circle cx="175" cy="119" r="5.5" fill="#185FA5"/>
+<circle cx="35" cy="164" r="5.5" fill="#854F0B"/>
+<circle cx="140" cy="164" r="5.5" fill="#854F0B"/>
+
+<text x="110" y="205" text-anchor="middle" font-size="12" fill="#5F5E5A">各層から個別に抽出</text>
+</g>
+
+<!-- 3. Cluster Sampling -->
+<g transform="translate(520, 75)">
+<rect x="0" y="0" width="240" height="220" rx="8" fill="none" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="120" y="28" text-anchor="middle" font-size="15" font-weight="500" fill="#2C2C2A">クラスター抽出</text>
+
+<!-- 4 clusters -->
+<ellipse cx="65" cy="80" rx="40" ry="26" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+<ellipse cx="175" cy="80" rx="40" ry="26" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+<ellipse cx="65" cy="155" rx="40" ry="26" fill="#FAECE7" opacity="0.7" stroke="#993C1D" stroke-width="1.2"/>
+<ellipse cx="175" cy="155" rx="40" ry="26" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+
+<g opacity="0.3">
+<circle cx="48" cy="74" r="4" fill="#888780"/>
+<circle cx="70" cy="74" r="4" fill="#888780"/>
+<circle cx="63" cy="92" r="4" fill="#888780"/>
+<circle cx="82" cy="80" r="4" fill="#888780"/>
+<circle cx="158" cy="74" r="4" fill="#888780"/>
+<circle cx="180" cy="74" r="4" fill="#888780"/>
+<circle cx="172" cy="92" r="4" fill="#888780"/>
+<circle cx="192" cy="80" r="4" fill="#888780"/>
+<circle cx="158" cy="148" r="4" fill="#888780"/>
+<circle cx="180" cy="148" r="4" fill="#888780"/>
+<circle cx="172" cy="166" r="4" fill="#888780"/>
+<circle cx="192" cy="155" r="4" fill="#888780"/>
+</g>
+<circle cx="48" cy="148" r="5.5" fill="#993C1D"/>
+<circle cx="70" cy="148" r="5.5" fill="#993C1D"/>
+<circle cx="63" cy="166" r="5.5" fill="#993C1D"/>
+<circle cx="82" cy="155" r="5.5" fill="#993C1D"/>
+
+<text x="120" y="205" text-anchor="middle" font-size="12" fill="#5F5E5A">集団単位で全数抽出する</text>
+</g>
+
+<text x="400" y="335" text-anchor="middle" font-size="13" fill="#5F5E5A">●淡色: 母集団  ●濃色: 抽出された標本</text>
+<text x="400" y="358" text-anchor="middle" font-size="13" fill="#2C2C2A">設計を無視した解析は、たとえ標本サイズが大きくても母集団に対して系統的な偏りを残す</text>
+</svg>

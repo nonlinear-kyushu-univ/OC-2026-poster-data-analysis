@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="683.25" height="341.25" viewBox="68.50 14.00 683.25 341.25" font-family="sans-serif">
+<text x="400" y="35" text-anchor="middle" font-size="20" font-weight="500" fill="#2C2C2A">精度 (precision) と正確さ (accuracy)</text>
+
+<!-- Target 1: Low accuracy, low precision -->
+<g transform="translate(140, 130)">
+<circle cx="0" cy="0" r="60" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="42" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="22" fill="none" stroke="#888780" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="6" fill="#888780" opacity="0.5"/>
+<circle cx="-38" cy="-28" r="3.5" fill="#A32D2D"/>
+<circle cx="22" cy="-44" r="3.5" fill="#A32D2D"/>
+<circle cx="-44" cy="22" r="3.5" fill="#A32D2D"/>
+<circle cx="38" cy="38" r="3.5" fill="#A32D2D"/>
+<circle cx="-16" cy="50" r="3.5" fill="#A32D2D"/>
+</g>
+<text x="140" y="240" text-anchor="middle" font-size="13" font-weight="500" fill="#2C2C2A">低正確・低精度</text>
+<text x="140" y="262" text-anchor="middle" font-size="12" fill="#5F5E5A">高 系統誤差 / 高 偶然誤差</text>
+
+<!-- Target 2: Low accuracy, high precision -->
+<g transform="translate(320, 130)">
+<circle cx="0" cy="0" r="60" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="42" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="22" fill="none" stroke="#888780" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="6" fill="#888780" opacity="0.5"/>
+<circle cx="34" cy="-32" r="3.5" fill="#A32D2D"/>
+<circle cx="38" cy="-27" r="3.5" fill="#A32D2D"/>
+<circle cx="32" cy="-24" r="3.5" fill="#A32D2D"/>
+<circle cx="40" cy="-32" r="3.5" fill="#A32D2D"/>
+<circle cx="36" cy="-29" r="3.5" fill="#A32D2D"/>
+</g>
+<text x="320" y="240" text-anchor="middle" font-size="13" font-weight="500" fill="#2C2C2A">低正確・高精度</text>
+<text x="320" y="262" text-anchor="middle" font-size="12" fill="#5F5E5A">高 系統誤差 / 低 偶然誤差</text>
+
+<!-- Target 3: High accuracy, low precision -->
+<g transform="translate(500, 130)">
+<circle cx="0" cy="0" r="60" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="42" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="22" fill="none" stroke="#888780" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="6" fill="#888780" opacity="0.5"/>
+<circle cx="-28" cy="-16" r="3.5" fill="#A32D2D"/>
+<circle cx="22" cy="-22" r="3.5" fill="#A32D2D"/>
+<circle cx="-22" cy="28" r="3.5" fill="#A32D2D"/>
+<circle cx="28" cy="22" r="3.5" fill="#A32D2D"/>
+<circle cx="0" cy="0" r="3.5" fill="#A32D2D"/>
+</g>
+<text x="500" y="240" text-anchor="middle" font-size="13" font-weight="500" fill="#2C2C2A">高正確・低精度</text>
+<text x="500" y="262" text-anchor="middle" font-size="12" fill="#5F5E5A">低 系統誤差 / 高 偶然誤差</text>
+
+<!-- Target 4: High accuracy, high precision -->
+<g transform="translate(680, 130)">
+<circle cx="0" cy="0" r="60" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="42" fill="none" stroke="#B4B2A9" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="22" fill="none" stroke="#888780" stroke-width="0.8"/>
+<circle cx="0" cy="0" r="6" fill="#888780" opacity="0.5"/>
+<circle cx="-3" cy="-2" r="3.5" fill="#0F6E56"/>
+<circle cx="2" cy="-3" r="3.5" fill="#0F6E56"/>
+<circle cx="-2" cy="3" r="3.5" fill="#0F6E56"/>
+<circle cx="4" cy="2" r="3.5" fill="#0F6E56"/>
+<circle cx="0" cy="-1" r="3.5" fill="#0F6E56"/>
+</g>
+<text x="680" y="240" text-anchor="middle" font-size="13" font-weight="500" fill="#2C2C2A">高正確・高精度</text>
+<text x="680" y="262" text-anchor="middle" font-size="12" fill="#5F5E5A">低 系統誤差 / 低 偶然誤差</text>
+
+<!-- Bottom explanation -->
+<text x="400" y="320" text-anchor="middle" font-size="14" fill="#2C2C2A">系統誤差は反復しても消えない / 偶然誤差は反復平均で減少する</text>
+<text x="400" y="350" text-anchor="middle" font-size="12" fill="#5F5E5A">中心の灰色●が真値、外側●が観測値</text>
+</svg>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="728.50" height="546.50" viewBox="35.50 13.75 728.50 546.50" font-family="sans-serif">
+<text x="400" y="35" text-anchor="middle" font-size="20" font-weight="500" fill="#2C2C2A">データの構造に応じた帰納バイアスの設計</text>
+
+<!-- Column headers -->
+<text x="100" y="75" text-anchor="middle" font-size="13" font-weight="500" fill="#5F5E5A">データの構造</text>
+<text x="320" y="75" text-anchor="middle" font-size="13" font-weight="500" fill="#5F5E5A">対応するモデル</text>
+<text x="600" y="75" text-anchor="middle" font-size="13" font-weight="500" fill="#5F5E5A">組み込まれる帰納バイアス</text>
+
+<line x1="40" y1="85" x2="760" y2="85" stroke="#D3D1C7" stroke-width="0.8"/>
+
+<!-- Row 1: Image / CNN -->
+<g>
+<rect x="55" y="105" width="90" height="70" rx="4" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.8"/>
+<g stroke="#185FA5" stroke-width="0.4" opacity="0.5">
+<line x1="78" y1="105" x2="78" y2="175"/>
+<line x1="100" y1="105" x2="100" y2="175"/>
+<line x1="122" y1="105" x2="122" y2="175"/>
+<line x1="55" y1="128" x2="145" y2="128"/>
+<line x1="55" y1="151" x2="145" y2="151"/>
+</g>
+<rect x="78" y="128" width="22" height="23" fill="#185FA5" opacity="0.6"/>
+<text x="100" y="195" text-anchor="middle" font-size="13" font-weight="500" fill="#0C447C">画像</text>
+
+<text x="320" y="135" text-anchor="middle" font-size="15" font-weight="500" fill="#2C2C2A">畳み込みNN (CNN)</text>
+<text x="320" y="158" text-anchor="middle" font-size="12" fill="#5F5E5A">Conv + Pooling</text>
+
+<text x="600" y="135" text-anchor="middle" font-size="13" fill="#2C2C2A">並進不変性 / 局所相関</text>
+<text x="600" y="158" text-anchor="middle" font-size="11" fill="#5F5E5A">同じ特徴がどこにあっても同じ出力</text>
+</g>
+
+<line x1="40" y1="220" x2="760" y2="220" stroke="#D3D1C7" stroke-width="0.5" stroke-dasharray="3 3"/>
+
+<!-- Row 2: Sequence / RNN -->
+<g>
+<g transform="translate(40, 245)">
+<rect x="0" y="20" width="22" height="22" rx="2" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+<rect x="28" y="20" width="22" height="22" rx="2" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+<rect x="56" y="20" width="22" height="22" rx="2" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+<rect x="84" y="20" width="22" height="22" rx="2" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+<rect x="112" y="20" width="22" height="22" rx="2" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+<line x1="11" y1="50" x2="123" y2="50" stroke="#0F6E56" stroke-width="0.8"/>
+<polygon points="123,50 118,47 118,53" fill="#0F6E56"/>
+<text x="67" y="68" text-anchor="middle" font-size="11" fill="#085041">時間方向</text>
+</g>
+<text x="100" y="335" text-anchor="middle" font-size="13" font-weight="500" fill="#085041">系列データ</text>
+
+<text x="320" y="280" text-anchor="middle" font-size="15" font-weight="500" fill="#2C2C2A">再帰型 (RNN, LSTM)</text>
+<text x="320" y="303" text-anchor="middle" font-size="12" fill="#5F5E5A">隠れ状態を時間方向に更新</text>
+
+<text x="600" y="280" text-anchor="middle" font-size="13" fill="#2C2C2A">時間方向の逐次依存</text>
+<text x="600" y="303" text-anchor="middle" font-size="11" fill="#5F5E5A">前時刻の状態を記憶し統合</text>
+</g>
+
+<line x1="40" y1="360" x2="760" y2="360" stroke="#D3D1C7" stroke-width="0.5" stroke-dasharray="3 3"/>
+
+<!-- Row 3: Graph / GNN -->
+<g>
+<g transform="translate(45, 385)">
+<line x1="20" y1="25" x2="60" y2="12" stroke="#7F77DD" stroke-width="1"/>
+<line x1="20" y1="25" x2="60" y2="42" stroke="#7F77DD" stroke-width="1"/>
+<line x1="60" y1="12" x2="100" y2="25" stroke="#7F77DD" stroke-width="1"/>
+<line x1="60" y1="42" x2="100" y2="25" stroke="#7F77DD" stroke-width="1"/>
+<line x1="60" y1="12" x2="60" y2="42" stroke="#7F77DD" stroke-width="1"/>
+<circle cx="20" cy="25" r="7" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<circle cx="60" cy="12" r="7" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<circle cx="60" cy="42" r="7" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<circle cx="100" cy="25" r="7" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+</g>
+<text x="100" y="455" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">グラフ</text>
+
+<text x="320" y="415" text-anchor="middle" font-size="15" font-weight="500" fill="#2C2C2A">グラフNN (GNN)</text>
+<text x="320" y="438" text-anchor="middle" font-size="12" fill="#5F5E5A">メッセージ伝播</text>
+
+<text x="600" y="415" text-anchor="middle" font-size="13" fill="#2C2C2A">置換不変性 / 局所近傍関係</text>
+<text x="600" y="438" text-anchor="middle" font-size="11" fill="#5F5E5A">隣接ノードから情報を集約・更新</text>
+</g>
+
+<line x1="40" y1="475" x2="760" y2="475" stroke="#D3D1C7" stroke-width="0.5" stroke-dasharray="3 3"/>
+
+<!-- Row 4: Physical laws / PINN -->
+<g>
+<g transform="translate(50, 495)">
+<rect x="0" y="0" width="100" height="40" rx="4" fill="#FAECE7" stroke="#993C1D" stroke-width="0.8"/>
+<text x="50" y="18" text-anchor="middle" font-size="12" fill="#993C1D">∂u/∂t</text>
+<text x="50" y="34" text-anchor="middle" font-size="12" fill="#993C1D">= D∇²u</text>
+</g>
+<text x="100" y="555" text-anchor="middle" font-size="13" font-weight="500" fill="#712B13">物理現象</text>
+
+<text x="320" y="510" text-anchor="middle" font-size="15" font-weight="500" fill="#2C2C2A">物理情報NN (PINN)</text>
+<text x="320" y="533" text-anchor="middle" font-size="12" fill="#5F5E5A">微分方程式を組込</text>
+
+<text x="600" y="510" text-anchor="middle" font-size="13" fill="#2C2C2A">物理法則 / 保存則</text>
+<text x="600" y="533" text-anchor="middle" font-size="11" fill="#5F5E5A">物理方程式からの逸脱を罰則化</text>
+</g>
+</svg>
